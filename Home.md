@@ -13,6 +13,7 @@ Features required for this project
 * WiFi : ESP8266
   * Connecting Network Time Protocol server
   * Connecting IoT platform
+  * Select WiFi network and save connection information
 * IoT Platform : Blynk
   * Monitor Temperature from Mobile Device
   * Record to Cloud database
