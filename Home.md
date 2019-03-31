@@ -1,7 +1,6 @@
-Welcome to the Desktop Clock 3 wiki!
+# Welcome to the Desktop Clock 3 wiki!
 
-Features required for this project
-
+### /////// Requirements for Desktop Clock version 3.0 ////////
 * Display : 1.8 Color TFT LCD
 * Clock : RTC Module DS3231
   * Keep time and hold power without for outside power.
@@ -17,4 +16,14 @@ Features required for this project
 * IoT Platform : Blynk
   * Monitor Temperature from Mobile Device
   * Record to Cloud database
+
+### /////////////////////////////////////////////////////////////////
+
+### History
+
+
+### 2019/3/30
+
+### 2019/3/16
+
 
