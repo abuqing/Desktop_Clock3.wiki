@@ -25,6 +25,7 @@
 ### 2019/3/30
 Implemented RTC module(DS3231) and CDS(Lighting sensor).
 Implemented a touch sensor and controls the display ON/OFF.
+
 ![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19033002.jpg)
 ![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19033003.jpg)
 ![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/20190330.gif)
@@ -32,6 +33,7 @@ Implemented a touch sensor and controls the display ON/OFF.
 ### 2019/3/16
 Check the LCD display to work with the sample program.
 Using the Adafruit-ST7735-Library　[https://github.com/adafruit/Adafruit-ST7735-Library/](https://github.com/adafruit/Adafruit-ST7735-Library/)
+
 ![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19031602.jpg)
 ![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19031601.jpg)
 ![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/20190316.gif)
