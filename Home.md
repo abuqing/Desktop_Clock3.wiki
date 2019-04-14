@@ -2,20 +2,22 @@
 
 ### /////// Requirements for Desktop Clock version 3.0 ////////
 * Display : 1.8 Color TFT LCD
+  * [x] Display date time.
+　* [x] Display temperature and lighting value.
 * Clock : RTC Module DS3231
-  * Keep time and hold power without for outside power.
-  * Auto Adjust time or location with Network Time Protocol.
+  * [x] Keep time and hold power without for outside power.
+  * [ ] Auto Adjust time or location with Network Time Protocol.
 * Temperature sensor : DS3231 built-in sensor
-  * Display temperature value
+  * [x] Get temperature value
 * Lighting sensor
-  * Adjust display contrast
+  * [x] Adjust display brightness
 * WiFi : ESP8266
-  * Connecting Network Time Protocol server
-  * Connecting IoT platform
-  * Select WiFi network and save connection information
+  * [ ] Connecting Network Time Protocol server
+  * [ ] Connecting IoT platform
+  * [ ] Select WiFi network and save connection information
 * IoT Platform : Blynk
-  * Monitor Temperature from Mobile Device
-  * Record to Cloud database
+  * [ ] Monitor Temperature from Mobile Device
+  * [ ] Record to Cloud database
 
 ### /////////////////////////////////////////////////////////////////
 
