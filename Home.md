@@ -21,6 +21,33 @@
 
 ### History
 
+### 2019/4/6
+Assemble the electronic components.
+
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19040604.jpg)
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19040608.jpg)
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19040606.jpg)
+
+### 2019/4/4
+Before I ordered 3D print, I sent 3D data to several stores and heard the unit price.
+The Price was different for each shop. 
+* Shop A 100CNY/15USD
+* Shop B 200CNY/30USD
+* Shop C 80CNY/12USD
+* Shop D 17CNY/2.5USD  
+
+Of course I bought at "Shop D". And it arrived 3 days later.
+
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19033102.jpg)
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19033101.jpg)
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19033103.jpg)
+
+### 2019/4/1
+Modeling with 3DCAD Software and order the enclosure in 3D print.
+
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19032901.jpg)
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19032902.jpg)
+![](https://raw.githubusercontent.com/wiki/abuqing/Desktop_Clock3/github19032903.gif)
 
 ### 2019/3/30
 Implemented RTC module(DS3231) and CDS(Lighting sensor).
