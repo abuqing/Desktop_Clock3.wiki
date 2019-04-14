@@ -6,7 +6,6 @@
 　* [x] Display temperature and lighting value.
 * Clock : RTC Module DS3231
   * [x] Keep time and hold power without for outside power.
-  * [ ] Auto Adjust time or location with Network Time Protocol.
 * Temperature sensor : DS3231 built-in sensor
   * [x] Get temperature value
 * Lighting sensor
@@ -15,6 +14,7 @@
   * [ ] Connecting Network Time Protocol server
   * [ ] Connecting IoT platform
   * [ ] Select WiFi network and save connection information
+  * [ ] Auto Adjust time with Network Time Protocol.
 * IoT Platform : Blynk
   * [ ] Monitor Temperature from Mobile Device
   * [ ] Record to Cloud database
