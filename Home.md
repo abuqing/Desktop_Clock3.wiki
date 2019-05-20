@@ -23,8 +23,15 @@
 
 ### History
 
+### 2019/5/3
+Finished !
+
 ### 2019/4/25
-I ordered 3D print parts as 2nd try with improved shape.
+I ordered 3D print parts as 2nd try with improved shape.  
+* Export STL data with increased model accuracy  
+* Add Front panel mounting holes  
+* Increase the height of the rib shape.
+
 
 ### 2019/4/24
 Work with the cloud on the Blynk IoT platform.
@@ -32,8 +39,8 @@ View sensor values and trends in your smartphone Blynk app.
 
 
 ### 2019/4/20
-Get the time from the NTP server.
-Synchronize the got latest time to the RTC module.
+Get the time from the NTP server.  
+Synchronize the got latest time to the RTC module.  
 Reflects the time zone set in the "WiFiManager" library custom parameter.
 
 ### 2019/4/17
