@@ -27,8 +27,14 @@
 I ordered 3D print parts as 2nd try with improved shape.
 
 ### 2019/4/24
+Work with the cloud on the Blynk IoT platform.
+View sensor values and trends in your smartphone Blynk app.
+
 
 ### 2019/4/20
+Get the time from the NTP server.
+Synchronize the got latest time to the RTC module.
+Reflects the time zone set in the "WiFiManager" library custom parameter.
 
 ### 2019/4/17
 Connect to the Internet with WiFi  
