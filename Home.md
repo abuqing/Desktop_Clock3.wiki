@@ -11,17 +11,29 @@
 * Lighting sensor
   * [x] Adjust display brightness
 * WiFi : ESP8266
-  * [ ] Connecting Network Time Protocol server
-  * [ ] Connecting IoT platform
-  * [ ] Select WiFi network and save connection information
-  * [ ] Auto Adjust time with Network Time Protocol.
+  * [x] Connecting Network Time Protocol server
+  * [x] Connecting IoT platform
+  * [x] Select WiFi network and save connection information
+  * [x] Adjust timezone.
 * IoT Platform : Blynk
-  * [ ] Monitor Temperature from Mobile Device
-  * [ ] Record to Cloud database
+  * [x] Monitor Temperature from Mobile Device
+  * [x] Record to Cloud database
 
 ### /////////////////////////////////////////////////////////////////
 
 ### History
+
+### 2019/4/25
+I ordered 3D print parts as 2nd try with improved shape.
+
+### 2019/4/24
+
+### 2019/4/20
+
+### 2019/4/17
+Connect to the Internet with WiFi  
+The SSID and password can be changed using the library "WiFiManager".  
+[https://github.com/tzapu/WiFiManager](https://github.com/tzapu/WiFiManager)
 
 ### 2019/4/6
 Assemble the electronic components.
